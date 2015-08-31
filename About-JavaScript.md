@@ -1,4 +1,4 @@
-# About JavaScript
+### # About JavaScript
 
 ## Operators
 
@@ -6,7 +6,7 @@
 
 #### `+` -- addition
 
-Given two `Number` values, produces the sum of those values as another `Number`. For example:
+_Given two `Number` values, produces the sum of those values as another `Number`. For example:_
 
     1 + 1 // yields 2
     2 + 2 // yields 4
