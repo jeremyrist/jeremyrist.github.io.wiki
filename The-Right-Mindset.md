@@ -1,10 +1,11 @@
-The Right Mindset
+**The Right Mindset**
 
-Major themes from the Carol Dweck TED Talk:
-- Learning is better when you understand that there is no such thing as "I'm a failure," but instead only "I haven't gotten there yet."
+_Major themes from the Carol Dweck TED Talk:_
 
-- Anyone can learn anything. 
+**_-_** Learning is better when you understand that there is no such thing as "I'm a failure," but instead only "I haven't gotten there yet."
 
-- A big secret to successful learning seems to be earnest, self-motivated effort.
+**_-_ **Anyone can learn anything. 
 
-- She was great but probably the last person you wanna get stuck with at a cocktail party...
+**_-_** A big secret to successful learning seems to be earnest, self-motivated effort.
+
+**_-_** She was great but probably the last person you wanna get stuck with at a cocktail party...
