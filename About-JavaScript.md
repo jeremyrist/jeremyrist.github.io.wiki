@@ -32,3 +32,23 @@
 **NaN** stands for **"Not-A-Number"** and is returned when a math problem involves something that is not numbers.
 
 **Infinity** is the same as infinity in math.
+
+A program goes from statement to statement.
+An expression is any piece of a statement.
+The control flow is how you go from statement to statement.
+
+node is a REPL which stands for Read Evaluate Print Loop.
+
+A FUNCTION DEFINITION
+function identifier() {
+};
+
+identifier is simply a "name"
+Functions are a snippet of code that when told to do its job executes everything inside the curly braces.
+
+Semi-colons are statement operators. 
+Quotation marks are delimiters.
+Strings without quotation marks are "bare-words".
+
+typeof is a unary operator meaning it only has one operand.
+typeof tells us what kind of primitive type whatever you want to know is. Sometimes it gives really weird answers though. Like undefined and whatnot. 
