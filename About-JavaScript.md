@@ -45,6 +45,7 @@ function identifier() {
 
 identifier is simply a "name"
 Functions are a snippet of code that when told to do its job executes everything inside the curly braces.
+Function invocation is done by using just the identifier and parentheses.
 
 Semi-colons are statement operators. 
 Quotation marks are delimiters.
