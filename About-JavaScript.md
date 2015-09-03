@@ -45,7 +45,7 @@ function identifier() {
 
 identifier is simply a "name"
 Functions are a snippet of code that when told to do its job executes everything inside the curly braces.
-Function invocation is done by using just the identifier and parentheses.
+Function invocation is done by using just the identifier and parentheses. Also called "calling" the function.
 
 Semi-colons are statement operators. 
 Quotation marks are delimiters.
@@ -53,3 +53,5 @@ Strings without quotation marks are "bare-words".
 
 typeof is a unary operator meaning it only has one operand.
 typeof tells us what kind of primitive type whatever you want to know is. Sometimes it gives really weird answers though. Like undefined and whatnot. 
+
+Weirdo operator I think is a "." and we will go over this tomorrow. 
